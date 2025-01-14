@@ -20,3 +20,7 @@ Example commits:
 `PianoRoll/Fix: Crash on frame 32`
 
 `RNG/Feat: Allow locking RNG index`
+
+# Dependencies
+
+Code of dependencies, such as `mupen-lua-ugui.lua` or `linq.lua` is not to be edited, unless when copying in upstream changes.
