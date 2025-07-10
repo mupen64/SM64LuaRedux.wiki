@@ -1,1 +1,0 @@
-See [CONTRIBUTING.md](https://github.com/mupen64/SM64LuaRedux/blob/master/CONTRIBUTING.md).
